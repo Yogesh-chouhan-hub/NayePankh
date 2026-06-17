@@ -201,6 +201,10 @@ ul{
   color:black;
 }
 
+.mobile-btns{
+    display:none;
+}
+
 @media(max-width:768px){
 
   .hamburger{
@@ -233,12 +237,12 @@ ul{
     right:0;
   }
 
-  .mobile-btns{
-    display:flex;
-    flex-direction:column;
-    gap:1rem;
-    margin-top:2rem;
-  }
+   .mobile-btns{
+        display:flex;
+        flex-direction:column;
+        gap:1rem;
+        margin-top:2rem;
+    }
 
   .hero{
     text-align:center;
@@ -261,6 +265,7 @@ ul{
     width:100%;
   }
 }
+
 
 .stats{
     position: relative;
